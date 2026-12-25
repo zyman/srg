@@ -1,2 +1,2 @@
 # Optional local MCP bridge only. Gateway and CLI remain standard-library-only.
-mcp==2.3.0
+mcp==2.4.0
